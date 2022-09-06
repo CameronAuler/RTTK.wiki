@@ -12,3 +12,5 @@ The objective of the RTTK project is to provide quick access to essential tools 
 - arp-a host to router connection
 - Web parser
 - Social media user scanner
+
+[Other tool ideas](https://osintframework.com/)
