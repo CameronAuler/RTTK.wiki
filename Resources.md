@@ -22,3 +22,23 @@
 - [Red Team Reconnaissance Techniques](https://www.youtube.com/watch?v=BWaGnsRirtU)
 - [Python3 For Pentesting - Introduction Series](https://www.youtube.com/watch?v=UadqiHXfvsg&list=PLBf0hzazHTGM_dncTqO9l-0zUQYP0nNPU)
 - [Introduction #0 | Creating hacking tools | python](https://www.youtube.com/watch?v=CvCHyfugzD8&list=PLRYwL29Fme1bhuVhcvIX0lIK6VW1ZZLGW)
+- [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk)
+- [Series](https://www.youtube.com/watch?v=YNzkGqcggw0&list=PL6gx4Cwl9DGBuWk2MR-drcaZAh8hdRUHq)
+- [Web App Vulnerabilities - DevSecOps Course for Beginners](https://www.youtube.com/watch?v=F5KJVuii0Yw)
+- [How to build a simple SQL injection scanner in Python](https://www.youtube.com/watch?v=EYIi9VA-eyA)
+- [Python Sockets Simply Explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
+- [Code Your own Python3 OSINT Tool](https://www.youtube.com/watch?v=5FbFS1l7vyE)
+- [OSINT tools to track you down. You cannot hide.](https://www.youtube.com/watch?v=OsY32K1s51Y)
+- [Extract iPhone and Android EXIF metadata from online photos using PYTHON // OSINT with Kali Linux](https://www.youtube.com/watch?v=A_itRNhbgZk)
+- [Open-Source Intelligence (OSINT) in 5 Hours - Full Course - Learn OSINT!](https://www.youtube.com/watch?v=qwA6MmbeGNo)
+- [Python Tutorial - || Create a EMAIL Bomb/Bomber || Code Walk-through || Hacking/Info-Sec ||](https://www.youtube.com/watch?v=9R0Zg3MCpUo&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A)
+- 
+- 
+- 
+- 
+
+
+
+
+
+
