@@ -14,3 +14,4 @@ The Squeegee web scraper is a highly versatile web scraping tool that allows the
 - [Pagination fix](https://www.youtube.com/watch?v=C2w18Wou3aU)
 - [scrape speed](https://www.youtube.com/watch?v=qQDB6SE0a9c)
 - [Knowing what to scrape](https://www.youtube.com/watch?v=0yANi5xUahk)
+- [scrapy basics](https://www.youtube.com/watch?v=MaPyt6dpnVY)
