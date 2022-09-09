@@ -1,0 +1,3 @@
+The Squeegee web scraper is a highly versatile web scraping tool that allows the user to scrape a website based on situational criteria.
+
+The main scraping process utilizes 3 different plugins for 3 different modes, the first mode is speed scraping which is done using Scrapy, because it is incredibly fast and it can process a lot of data in a short period of time. The second mode is the verbose mode which is programmed using the plugin Selenium which is slightly slower, but it scans javascript as well as HTML and it also scans the website for basic vulnerabilities. The third mode is the basic mode which is less processing power intensive, but it is still a great tool for a basic scan.
