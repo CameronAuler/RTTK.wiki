@@ -11,3 +11,4 @@ The Squeegee web scraper is a highly versatile web scraping tool that allows the
 - [web scraper and Scrapy setup](https://www.youtube.com/watch?v=wQOkQmqb1oA)
 - [Web Scraping Expansion](https://www.youtube.com/watch?v=E6rut-ozKhQ)
 - [How to not get black listed while web scraping](https://www.youtube.com/watch?v=B4VPmdteI5A)
+- [Pagination fix](https://www.youtube.com/watch?v=C2w18Wou3aU)
