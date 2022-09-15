@@ -1,3 +1,10 @@
+Things to do . . .
+- color the text
+- Make the tool menus
+- Make the notes interface
+- 
+
+
 
 ***
 ### Troubleshooting
