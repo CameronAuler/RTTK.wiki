@@ -8,8 +8,8 @@ The objective of the RTTK project is to provide quick access to essential tools 
 |  |  |  |
 |  |  |  |
 | **OSINT** | Sqeegee | Web and Email Scraper |
-|  |  |  |
-|  |  |  |
+|  | Net Scan | Network scanner |
+|  | kroD | Internet Intel Collection |
 |  |  |  |
 | **PROBE** | VScan | vulnerability scanner/tester |
 |  |  |  |
