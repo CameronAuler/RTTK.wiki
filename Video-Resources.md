@@ -53,4 +53,5 @@
 - [Password Manager in Python](https://www.youtube.com/watch?v=O8596GPSJV4)
 - [Responsive Web Design Tutorial (Complete Course)](https://www.youtube.com/watch?v=DLM7UsHZdIQ&t=21s)
 - [Creating my own Secure Password Manager in Python!](https://www.youtube.com/watch?v=KQjf9get6PE)
-[gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
+- [gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
+- [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
