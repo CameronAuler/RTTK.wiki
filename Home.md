@@ -4,6 +4,12 @@ The objective of the RTTK project is to provide quick access to essential tools 
 - DRE: DNS Resolution Enumeration
 - MITM :
 
+- sql injection
+- command injection
+- Local File inclusion
+- X scripting
+- web enumeration
+
 ### RTTK Application Breakdown
 | Classification | Tool | tool type |
 | -------------- | ---- | --------- |
