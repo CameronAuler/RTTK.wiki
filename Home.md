@@ -33,11 +33,11 @@ The objective of the RTTK project is to provide quick access to essential tools 
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| **OPTIONS** | Proxypong | proxy rotation |
+| **OPTIONS** |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| **HELP** | Proxypong | proxy rotation |
+| **HELP** |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
