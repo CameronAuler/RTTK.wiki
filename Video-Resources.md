@@ -57,3 +57,4 @@
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
 - [file transfers](https://www.youtube.com/watch?v=qFVoMo6OMsQ)
 - [sockets explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
+- [Project Ideas](https://github.com/S12cybersecurity?tab=repositories)
