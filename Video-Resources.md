@@ -58,3 +58,4 @@
 - [file transfers](https://www.youtube.com/watch?v=qFVoMo6OMsQ)
 - [sockets explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
 - [Project Ideas](https://github.com/S12cybersecurity?tab=repositories)
+[Thread Pools](https://www.youtube.com/watch?v=2Koubj0fF9U)
