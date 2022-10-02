@@ -1,5 +1,3 @@
-- [Python3 For Pentesting - Developing A TCP Server & Understanding Sockets](https://www.youtube.com/watch?v=2P8s_KV51rM)
-- [Python3 For Pentesting - Developing A TCP Client](https://www.youtube.com/watch?v=xbeNk-UQ0kE)
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
 - [Building an Email Scraper Using Python 3 For Penetration Testing!](https://www.youtube.com/watch?v=VbQ3f9nUj3Q)
