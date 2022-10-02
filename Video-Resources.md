@@ -1,7 +1,6 @@
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
 - [Building an Email Scraper Using Python 3 For Penetration Testing!](https://www.youtube.com/watch?v=VbQ3f9nUj3Q)
-- [TryHackMe - Python for Pentesters](https://www.youtube.com/watch?v=JNYd44p7OCE)
 - [Web Scraping with Python - Beautiful Soup Crash Course](https://www.youtube.com/watch?v=XVv6mJpFOb0)
 - [Hacking networks with Python // Creating malicious packets and breaking TCP/IP rules](https://www.youtube.com/watch?v=CIWD9fYmDig)
 - [Python Cybersecurity - Network Tracking using Wireshark and Google Maps](https://www.youtube.com/watch?v=xuNuy8n8u-Y)
