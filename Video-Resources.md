@@ -1,7 +1,6 @@
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
 - [Hacking networks with Python // Creating malicious packets and breaking TCP/IP rules](https://www.youtube.com/watch?v=CIWD9fYmDig)
-- [Python Cybersecurity - Network Tracking using Wireshark and Google Maps](https://www.youtube.com/watch?v=xuNuy8n8u-Y)
 - [Python Projects | Find Phone Number Location Using Python In MAP](https://www.youtube.com/watch?v=Dz3rSZHnKkM)
 - [Python Socket Programming Tutorial](https://www.youtube.com/watch?v=3QiPPX-KeSc)
 - [Using Python to Build Dynamic Graphs with OSPF data with Visulizations](https://www.youtube.com/watch?v=JWpfrLSWr3M)
