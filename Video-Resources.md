@@ -65,3 +65,4 @@
 - [tool example](https://github.com/arismelachroinos/lscript)
 - [Hacking with SMS](https://www.youtube.com/watch?v=dSdBRrozFBc)
 - [Helpful account](https://www.youtube.com/channel/UCNmPE3nj8AukKQVkhBLHMPw/videos)
+- [python nmap](https://www.youtube.com/watch?v=K9GgOed2M68)
