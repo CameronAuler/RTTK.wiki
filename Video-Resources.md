@@ -30,6 +30,7 @@
 ## General Web Tools
 - [Python Website Scanner Tutorial](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 - [Web Crawler](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
+- [Admin Page Finder With Python ( Hacking Tools ) | TesKill](https://www.youtube.com/watch?v=yO5eCev_ohg)
 
 ## SQL Injection
 
@@ -47,7 +48,7 @@
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
 
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
-- [Admin Page Finder With Python ( Hacking Tools ) | TesKill](https://www.youtube.com/watch?v=yO5eCev_ohg)
+
 - [Ethical Hacking Tools Python - Full Course](https://www.youtube.com/watch?v=caRbyqZmC3o)
 - [The Ultimate Anonymity Online While Hacking](https://www.youtube.com/watch?v=B8FFEaI6WP8)
 - [Python Keylogger Tutorial - 1 - Introduction to Project Series](https://www.youtube.com/watch?v=9HCmuaertF8&list=PLhTjy8cBISEoYoJd-zR8EV0NqDddAjK3m)
