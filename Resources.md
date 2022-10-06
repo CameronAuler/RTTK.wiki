@@ -30,6 +30,8 @@
 
 ## Vulnerability Scanners
 - [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk)
+- [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk&t=4s)
+- [XSS vulnerability scanning](https://www.youtube.com/watch?v=clEAC3WklzY)
 
 ## General Web Tools
 - [Python Website Scanner Tutorial](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
@@ -86,3 +88,6 @@
 - [Making a Socks 5 proxy](https://www.youtube.com/watch?v=BKhOxsxS6dw)
 - [Sockets](https://www.youtube.com/watch?v=YwWfKitB8aA&t=2s)
 - [tor anonymity](https://www.youtube.com/watch?v=wJfa0qEzpJc)
+
+## Packet Manipulation
+- [Scapy - Packet Manipulation & Sniffing](https://www.youtube.com/watch?v=LvaII2PEwcQ)
