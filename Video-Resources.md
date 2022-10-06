@@ -7,13 +7,12 @@
 ## TCP/IP
 - [Hacking networks with Python // Creating malicious packets and breaking TCP/IP rules](https://www.youtube.com/watch?v=CIWD9fYmDig)
 - [Python Socket Programming Tutorial](https://www.youtube.com/watch?v=3QiPPX-KeSc)
+- [Python Network Programming - TCP/IP Socket Programming Series](https://www.youtube.com/watch?v=6jteAOmdsYg&list=PLhTjy8cBISErYuLZUvVOYsR1giva2payF)
 
 ## OSPF
 - [Using Python to Build Dynamic Graphs with OSPF data with Visulizations](https://www.youtube.com/watch?v=JWpfrLSWr3M)
 
 ## .
-- [Python Network Programming - TCP/IP Socket Programming Series](https://www.youtube.com/watch?v=6jteAOmdsYg&list=PLhTjy8cBISErYuLZUvVOYsR1giva2payF)
-- [Bandwidth Monitor in Python](https://www.youtube.com/watch?v=O76lnYFvbTU)
 - [Python 101 for Network Engineers](https://www.youtube.com/watch?v=m3KP--H2jNI)
 - [Network Programming with Python Course (build a port scanner, mailing client, chat room, DDOS)](https://www.youtube.com/watch?v=FGdiSJakIS4)
 - [Turn An Excel Sheet Into An Interactive Dashboard Using Python (Streamlit)](https://www.youtube.com/watch?v=Sb0A9i6d320)
