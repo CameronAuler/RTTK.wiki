@@ -23,8 +23,10 @@
 ## Vulnerability Scanners
 - [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk)
 
+## Web Tools
 - [Python Website Scanner Tutorial](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
-- [Web App Vulnerabilities - DevSecOps Course for Beginners](https://www.youtube.com/watch?v=F5KJVuii0Yw)
+- [Web Crawler](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
+
 - [How to build a simple SQL injection scanner in Python](https://www.youtube.com/watch?v=EYIi9VA-eyA)
 - [Python Sockets Simply Explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
 - [Code Your own Python3 OSINT Tool](https://www.youtube.com/watch?v=5FbFS1l7vyE)
