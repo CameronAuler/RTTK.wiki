@@ -6,6 +6,9 @@
 - [Complete Python Hacking Course: Beginner To Advance Part 2!](https://www.youtube.com/watch?v=7T_xVBwFdJA)
 - [Helpful account](https://www.youtube.com/channel/UCNmPE3nj8AukKQVkhBLHMPw/videos)
 - [Ethical Hacking With Python](https://www.youtube.com/playlist?list=PLHGPBKzD9DYU10VM6xcVoDSSVzt2MNdKf)
+- [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
+- [Malware with Python Series](https://www.youtube.com/playlist?list=PL8KnQ7ULK8egs86oy1gRRa21CGDrEefPw)
+- [Python Malware/Hacking Tutorials](https://www.youtube.com/playlist?list=PLrdeBRwgL0ToNwDbvkpV2Ss-yjCKDo-Zl)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
@@ -64,6 +67,7 @@
 
 ## Malware
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
+- [How trojans work // A simple trojan malware in python with a command and control server ( C2 )](https://www.youtube.com/watch?v=9OGYKDpjL3Y)
 
 ## Key Logger
 - [Python Keylogger with pynput](https://www.youtube.com/playlist?list=PLhTjy8cBISEoYoJd-zR8EV0NqDddAjK3m)
@@ -90,13 +94,16 @@
 ## SMS
 - [Hacking with SMS](https://www.youtube.com/watch?v=dSdBRrozFBc)
 
-## Proxy
+## Proxy's and VPNs
 - [Rotating proxies](https://www.youtube.com/watch?v=2gXE86ypgvA)
 - [Rotating Proxies 2](https://www.youtube.com/watch?v=vJwcW2gCCE4)
 - [Making a Socks 5 proxy](https://www.youtube.com/watch?v=BKhOxsxS6dw)
 - [Sockets](https://www.youtube.com/watch?v=YwWfKitB8aA&t=2s)
 - [tor anonymity](https://www.youtube.com/watch?v=wJfa0qEzpJc)
 - [Rotating Proxies](https://www.youtube.com/watch?v=vJwcW2gCCE4&t=485s)
+- [How To Anonymize Your Python Requests With Tor](https://www.youtube.com/watch?v=wJfa0qEzpJc&t=329s)
+- [Create your own secure VPN!](https://www.youtube.com/watch?v=MZR3URiMY90)
+- [setup a FREE VPN server in the cloud (AWS)](https://www.youtube.com/watch?v=m-i2JBtG4FE)
 
 ## Packet Manipulation
 - [Scapy - Packet Manipulation & Sniffing](https://www.youtube.com/watch?v=LvaII2PEwcQ)
