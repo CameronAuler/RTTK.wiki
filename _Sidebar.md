@@ -12,5 +12,5 @@
 - [[ Net Scan ]]
 - [[ Brutus ]]
 - [[ Squeegee ]]
-- [[ Dre ]]
+- [[ Dnum ]]
 - [[ Crack ]]
