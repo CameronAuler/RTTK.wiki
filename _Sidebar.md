@@ -22,6 +22,7 @@
 - [[ Crack ]]
 - [[ Proxy Pong ]]
 - [[ Vscan ]]
+- [[ Sinject ]]
 
 ## Troubleshooting
 - [[ Troubleshooting ]]
