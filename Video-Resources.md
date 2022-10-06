@@ -36,6 +36,7 @@
 
 ## Sockets
 - [Python Sockets Simply Explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
+- [file transfers](https://www.youtube.com/watch?v=qFVoMo6OMsQ)
 
 ## OSINT
 - [Code Your own Python3 OSINT Tool](https://www.youtube.com/watch?v=5FbFS1l7vyE)
@@ -58,15 +59,13 @@
 ## Tools
 - [IANS tool](https://github.com/giovanni-iannaccone/ians)
 
-
-
+## Bots
 - [gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
 
 ## DNS
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
 
-- [file transfers](https://www.youtube.com/watch?v=qFVoMo6OMsQ)
-- [sockets explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
+
 - [Project Ideas](https://github.com/S12cybersecurity?tab=repositories)
 - [Thread Pools](https://www.youtube.com/watch?v=2Koubj0fF9U)
 - [arguments and flags](https://www.youtube.com/watch?v=SJ2nWs4yl9k)
