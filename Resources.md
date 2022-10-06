@@ -30,7 +30,6 @@
 
 ## Vulnerability Scanners
 - [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk)
-- [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk&t=4s)
 - [XSS vulnerability scanning](https://www.youtube.com/watch?v=clEAC3WklzY)
 
 ## General Web Tools
@@ -38,6 +37,7 @@
 - [Web Crawler](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 - [Admin Page Finder With Python ( Hacking Tools ) | TesKill](https://www.youtube.com/watch?v=yO5eCev_ohg)
 - [web trraffic](https://www.youtube.com/watch?v=rvo8nwH7ZMs)
+- [User Agent Scripting](https://www.youtube.com/watch?v=90t9WkQbQ2E)
 
 ## SQL Injection
 
@@ -91,3 +91,6 @@
 
 ## Packet Manipulation
 - [Scapy - Packet Manipulation & Sniffing](https://www.youtube.com/watch?v=LvaII2PEwcQ)
+
+## MitM
+- [Man in the Middle Attack](https://www.youtube.com/watch?v=O1jpck31Ask)
