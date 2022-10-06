@@ -24,6 +24,9 @@
 - [Python WiFi](https://www.youtube.com/watch?v=SzYKzAHsdMg)
 - [python nmap](https://www.youtube.com/watch?v=K9GgOed2M68)
 
+## DoS
+- [Python Network Hacking with Kali Linux and Scapy = attack one!](https://www.youtube.com/watch?v=YKxKnVE5FaE)
+
 ## Red Team Tools
 - [Python3 For Pentesting - Introduction Series](https://www.youtube.com/watch?v=UadqiHXfvsg&list=PLBf0hzazHTGM_dncTqO9l-0zUQYP0nNPU)
 - [Introduction #0 | Creating hacking tools | python](https://www.youtube.com/watch?v=CvCHyfugzD8&list=PLRYwL29Fme1bhuVhcvIX0lIK6VW1ZZLGW)
@@ -38,6 +41,7 @@
 - [Admin Page Finder With Python ( Hacking Tools ) | TesKill](https://www.youtube.com/watch?v=yO5eCev_ohg)
 - [web trraffic](https://www.youtube.com/watch?v=rvo8nwH7ZMs)
 - [User Agent Scripting](https://www.youtube.com/watch?v=90t9WkQbQ2E)
+- [echo http request headers](https://www.youtube.com/watch?v=MllE0oJTDxs)
 
 ## SQL Injection
 
@@ -54,6 +58,7 @@
 
 ## Brute Force
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
+- [Website Bruteforcer using Python Requests [Ethical Hacking]](https://www.youtube.com/watch?v=q397v79AeDs)
 
 ## Malware
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
