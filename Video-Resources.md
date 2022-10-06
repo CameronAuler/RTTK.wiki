@@ -1,5 +1,6 @@
 ## Inspiration
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
+- [You suck at shell scripting: building awesome command line tools in Python for fun and profit!](https://www.youtube.com/watch?v=6OY1xFYJVxQ&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=20)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
@@ -14,6 +15,7 @@
 
 ## General Network
 - [Network Programming with Python Course (build a port scanner, mailing client, chat room, DDOS)](https://www.youtube.com/watch?v=FGdiSJakIS4)
+- [Python WiFi](https://www.youtube.com/watch?v=SzYKzAHsdMg)
 
 ## Red Team Tools
 - [Python3 For Pentesting - Introduction Series](https://www.youtube.com/watch?v=UadqiHXfvsg&list=PLBf0hzazHTGM_dncTqO9l-0zUQYP0nNPU)
@@ -23,20 +25,27 @@
 ## Vulnerability Scanners
 - [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk)
 
-## Web Tools
+## General Web Tools
 - [Python Website Scanner Tutorial](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 - [Web Crawler](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 
+## SQL Injection
 - [How to build a simple SQL injection scanner in Python](https://www.youtube.com/watch?v=EYIi9VA-eyA)
+
 - [Python Sockets Simply Explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
+
+## OSINT
 - [Code Your own Python3 OSINT Tool](https://www.youtube.com/watch?v=5FbFS1l7vyE)
 - [OSINT tools to track you down. You cannot hide.](https://www.youtube.com/watch?v=OsY32K1s51Y)
 - [Extract iPhone and Android EXIF metadata from online photos using PYTHON // OSINT with Kali Linux](https://www.youtube.com/watch?v=A_itRNhbgZk)
 - [Open-Source Intelligence (OSINT) in 5 Hours - Full Course - Learn OSINT!](https://www.youtube.com/watch?v=qwA6MmbeGNo)
+
+## SMTP
 - [Python Tutorial - || Create a EMAIL Bomb/Bomber || Code Walk-through || Hacking/Info-Sec ||](https://www.youtube.com/watch?v=9R0Zg3MCpUo&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A)
-- [You suck at shell scripting: building awesome command line tools in Python for fun and profit!](https://www.youtube.com/watch?v=6OY1xFYJVxQ&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=20)
+
+
 - [Complete Python Hacking Tutorial!](https://www.youtube.com/watch?v=qattlDUVNj8&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=17)
-- [Python WiFi](https://www.youtube.com/watch?v=SzYKzAHsdMg)
+
 - [Information Gathering For Ethical Hackers](https://www.youtube.com/watch?v=-IF71thbqRE)
 - [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
