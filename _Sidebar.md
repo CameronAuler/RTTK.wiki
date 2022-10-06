@@ -3,6 +3,7 @@
 ## Research and Design
 - [[ Resources ]]
 - [[ Optimizing Python Runtime Speed ]]
+- [[ ANSII Terminal Colors ]]
 
 
 ## UI Development
