@@ -47,6 +47,7 @@
 ## Brute Force
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
 
+## Malware
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
 
 - [Ethical Hacking Tools Python - Full Course](https://www.youtube.com/watch?v=caRbyqZmC3o)
