@@ -41,6 +41,7 @@
 ## SMTP
 - [Python Tutorial - || Create a EMAIL Bomb/Bomber || Code Walk-through || Hacking/Info-Sec ||](https://www.youtube.com/watch?v=9R0Zg3MCpUo&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A)
 
+## Brute Force
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
 - [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
 
