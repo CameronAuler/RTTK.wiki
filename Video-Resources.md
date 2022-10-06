@@ -69,9 +69,6 @@
 ## DNS
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
 
-
-- [arguments and flags](https://www.youtube.com/watch?v=SJ2nWs4yl9k)
-- [argparse for flags](https://www.youtube.com/watch?v=DTo5-M2dRT4)
 - [ospf network map](https://www.youtube.com/watch?v=lpZCm-VbbHA)
 - [tool example](https://github.com/arismelachroinos/lscript)
 - [Hacking with SMS](https://www.youtube.com/watch?v=dSdBRrozFBc)
