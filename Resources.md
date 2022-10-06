@@ -68,6 +68,7 @@
 ## Malware
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
 - [How trojans work // A simple trojan malware in python with a command and control server ( C2 )](https://www.youtube.com/watch?v=9OGYKDpjL3Y)
+- [How ransomware works // Coding a simple ransomware in python with a command and control server (C2)](https://www.youtube.com/watch?v=nHbBJeaMdvg)
 
 ## Key Logger
 - [Python Keylogger with pynput](https://www.youtube.com/playlist?list=PLhTjy8cBISEoYoJd-zR8EV0NqDddAjK3m)
@@ -84,6 +85,9 @@
 ## Bots
 - [gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
 - [Making A BOT That Changes IP Every Time He Does His Task (Selenium, Python, Psiphon)](https://www.youtube.com/watch?v=w6-28jcr09Q)
+
+## BotNets
+- [Coding A BotNet Virus](https://www.youtube.com/playlist?list=PLEMtjHf_ejy3X8n7ks0uaJmETSxIcFKqC)
 
 ## DNS
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
