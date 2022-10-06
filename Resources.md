@@ -73,6 +73,7 @@
 - [Python Keylogger with pynput](https://www.youtube.com/playlist?list=PLhTjy8cBISEoYoJd-zR8EV0NqDddAjK3m)
 - [Create an Advanced Keylogger in Python - Crash Course](https://www.youtube.com/watch?v=25um032xgrw)
 - [Advanced Keylogger - Send Screenshot By Mail | Learn to send attachment By Mail](https://www.youtube.com/watch?v=CvSFfStZ9oc)
+- [HOW TO MAKE A KEYLOGGER IN 19 LINES OF CODE - PYTHON TUTORIAL](https://www.youtube.com/watch?v=yvHrNlAF0Y0)
 
 ## Tools
 - [IANS tool](https://github.com/giovanni-iannaccone/ians)
@@ -110,3 +111,9 @@
 
 ## MitM
 - [Man in the Middle Attack](https://www.youtube.com/watch?v=O1jpck31Ask)
+
+## Viruses
+- [Python : How to make viruses with python (3 easy virus)](https://www.youtube.com/watch?v=qZikSq-4_so)
+
+## Worms
+- [How to create a Worm in python 3 | ⚠ Highly Destructive If Misused ⚠](https://www.youtube.com/watch?v=b69EJ1RWzyw)
