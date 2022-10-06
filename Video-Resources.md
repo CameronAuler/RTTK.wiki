@@ -78,6 +78,3 @@
 
 ## SMS
 - [Hacking with SMS](https://www.youtube.com/watch?v=dSdBRrozFBc)
-
-
-
