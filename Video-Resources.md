@@ -4,6 +4,7 @@
 - [Complete Python Hacking Tutorial!](https://www.youtube.com/watch?v=qattlDUVNj8&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=17)
 - [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
 - [Complete Python Hacking Course: Beginner To Advance Part 2!](https://www.youtube.com/watch?v=7T_xVBwFdJA)
+- [Helpful account](https://www.youtube.com/channel/UCNmPE3nj8AukKQVkhBLHMPw/videos)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
@@ -14,11 +15,13 @@
 - [Python Network Programming - TCP/IP Socket Programming Series](https://www.youtube.com/watch?v=6jteAOmdsYg&list=PLhTjy8cBISErYuLZUvVOYsR1giva2payF)
 
 ## OSPF
+- [ospf network map](https://www.youtube.com/watch?v=lpZCm-VbbHA)
 - [Using Python to Build Dynamic Graphs with OSPF data with Visulizations](https://www.youtube.com/watch?v=JWpfrLSWr3M)
 
 ## General Network
 - [Network Programming with Python Course (build a port scanner, mailing client, chat room, DDOS)](https://www.youtube.com/watch?v=FGdiSJakIS4)
 - [Python WiFi](https://www.youtube.com/watch?v=SzYKzAHsdMg)
+- [python nmap](https://www.youtube.com/watch?v=K9GgOed2M68)
 
 ## Red Team Tools
 - [Python3 For Pentesting - Introduction Series](https://www.youtube.com/watch?v=UadqiHXfvsg&list=PLBf0hzazHTGM_dncTqO9l-0zUQYP0nNPU)
@@ -69,9 +72,12 @@
 ## DNS
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
 
-- [ospf network map](https://www.youtube.com/watch?v=lpZCm-VbbHA)
+## Example Tools
 - [tool example](https://github.com/arismelachroinos/lscript)
+
+## SMS
 - [Hacking with SMS](https://www.youtube.com/watch?v=dSdBRrozFBc)
-- [Helpful account](https://www.youtube.com/channel/UCNmPE3nj8AukKQVkhBLHMPw/videos)
-- [python nmap](https://www.youtube.com/watch?v=K9GgOed2M68)
+
+
+
 - [tool ideas](https://github.com/nmmapper)
