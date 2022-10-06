@@ -78,6 +78,7 @@
 
 ## Bots
 - [gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
+- [Making A BOT That Changes IP Every Time He Does His Task (Selenium, Python, Psiphon)](https://www.youtube.com/watch?v=w6-28jcr09Q)
 
 ## DNS
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
