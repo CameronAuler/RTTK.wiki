@@ -5,6 +5,7 @@
 - [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
 - [Complete Python Hacking Course: Beginner To Advance Part 2!](https://www.youtube.com/watch?v=7T_xVBwFdJA)
 - [Helpful account](https://www.youtube.com/channel/UCNmPE3nj8AukKQVkhBLHMPw/videos)
+- [Ethical Hacking With Python](https://www.youtube.com/playlist?list=PLHGPBKzD9DYU10VM6xcVoDSSVzt2MNdKf)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
