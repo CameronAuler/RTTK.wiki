@@ -7,6 +7,7 @@
 
 
 ## UI Development
+- [[ Application Structure ]]
 
 ## Feature Development
 - [[ Functionality Features ]]
