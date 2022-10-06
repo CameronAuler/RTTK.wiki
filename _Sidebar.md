@@ -9,3 +9,8 @@
 ## UI Development
 
 ## Tool Development
+- [[ Net Scan ]]
+- [[ Brutus ]]
+- [[ Squeegee ]]
+- [[ Dre ]]
+- [[ Crack ]]
