@@ -19,8 +19,11 @@
 - [Python3 For Pentesting - Introduction Series](https://www.youtube.com/watch?v=UadqiHXfvsg&list=PLBf0hzazHTGM_dncTqO9l-0zUQYP0nNPU)
 
 - [Introduction #0 | Creating hacking tools | python](https://www.youtube.com/watch?v=CvCHyfugzD8&list=PLRYwL29Fme1bhuVhcvIX0lIK6VW1ZZLGW)
+
+## Vulnerability Scanners
 - [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk)
-- [Python Website Scanner Tutorial - 1 - Introduction Series](https://www.youtube.com/watch?v=YNzkGqcggw0&list=PL6gx4Cwl9DGBuWk2MR-drcaZAh8hdRUHq)
+
+- [Python Website Scanner Tutorial](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 - [Web App Vulnerabilities - DevSecOps Course for Beginners](https://www.youtube.com/watch?v=F5KJVuii0Yw)
 - [How to build a simple SQL injection scanner in Python](https://www.youtube.com/watch?v=EYIi9VA-eyA)
 - [Python Sockets Simply Explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
