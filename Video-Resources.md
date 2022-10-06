@@ -50,11 +50,11 @@
 ## Malware
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
 
-- [Ethical Hacking Tools Python - Full Course](https://www.youtube.com/watch?v=caRbyqZmC3o)
-- [The Ultimate Anonymity Online While Hacking](https://www.youtube.com/watch?v=B8FFEaI6WP8)
-- [Python Keylogger Tutorial - 1 - Introduction to Project Series](https://www.youtube.com/watch?v=9HCmuaertF8&list=PLhTjy8cBISEoYoJd-zR8EV0NqDddAjK3m)
+## Key Logger
+- [Python Keylogger with pynput](https://www.youtube.com/playlist?list=PLhTjy8cBISEoYoJd-zR8EV0NqDddAjK3m)
 - [Create an Advanced Keylogger in Python - Crash Course](https://www.youtube.com/watch?v=25um032xgrw)
 - [Advanced Keylogger - Send Screenshot By Mail | Learn to send attachment By Mail](https://www.youtube.com/watch?v=CvSFfStZ9oc)
+
 - [1 - Folium Intro - Web Mapping with Python Folium Basics Series](https://www.youtube.com/watch?v=stiRyR768Ig&list=PLO6KswO64zVs8qdRgduxUxdVOn1YseuVb)
 - [Python Web Scanner - Pt 01 | Programming Hacking Tools](https://www.youtube.com/watch?v=Wf8wIzFzbFU&list=PLGJe0xGh7cH35HAafEp0JWAjxO0-7qrJi)
 - [IANS tool](https://github.com/giovanni-iannaccone/ians)
