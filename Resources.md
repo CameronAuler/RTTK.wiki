@@ -9,6 +9,7 @@
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 - [Malware with Python Series](https://www.youtube.com/playlist?list=PL8KnQ7ULK8egs86oy1gRRa21CGDrEefPw)
 - [Python Malware/Hacking Tutorials](https://www.youtube.com/playlist?list=PLrdeBRwgL0ToNwDbvkpV2Ss-yjCKDo-Zl)
+- [PYTHON FOR PENETRATION TESTING - 1 | PYTHON TOOLS | SCRIPTING WITH PYTHON | PENTESTING WITH PYTHON](https://www.youtube.com/watch?v=ZnjWFCU5O2U&list=PLNtEViV_C8qgyZUThNZRe5JBxK9IZw-WQ)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
@@ -46,6 +47,7 @@
 - [User Agent Scripting](https://www.youtube.com/watch?v=90t9WkQbQ2E)
 - [echo http request headers](https://www.youtube.com/watch?v=MllE0oJTDxs)
 - [Making multiple HTTP requests using Python (synchronous, multiprocessing, multithreading, asyncio)](https://www.youtube.com/watch?v=R4Oz8JUuM4s)
+- [Login To Any Website using Python and Requests](https://www.youtube.com/watch?v=bM50i7sKwwM)
 
 ## SQL Injection
 [Just in Time MicroLesson™: Python - Exploiting SQL Injection](https://www.youtube.com/watch?v=RfY6vKkCouM)
@@ -65,6 +67,12 @@
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
 - [Website Bruteforcer using Python Requests [Ethical Hacking]](https://www.youtube.com/watch?v=q397v79AeDs)
 - [Brute-Forcing Vulnerable WebApps With Python | HakByte](https://www.youtube.com/watch?v=ArgRtCcIThA)
+- [Create Your Own Bruteforce Script Using Python // ~ Bug Bounty](https://www.youtube.com/watch?v=QJQh1ZV95JM)
+- [PYTHON FOR PENETRATION TESTING - 6 | SSH AND FTP SCRIPTS | BRUTE-FORCING SCRIPTS | AUTOMATING SSH](https://www.youtube.com/watch?v=1rtvP9rf5fg)
+- [BRUTEFORCING HASHES WITH PYTHON](https://www.youtube.com/watch?v=axuk7jX0QgQ)
+- [brute force a login page using python ](https://www.youtube.com/watch?v=LDdNt2bJ5NI)
+- [ssh brute force by python script](https://www.youtube.com/watch?v=Mul-zM8RZZU)
+- [Creating a Subdirectory Brute Forcing Tool in Python](https://www.youtube.com/watch?v=pMAPFwBYREg)
 
 ## Malware
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
@@ -82,6 +90,7 @@
 - [Project Ideas](https://github.com/S12cybersecurity?tab=repositories)
 - [sectools](https://sectools.org/)
 - [OSINT Framework](https://osintframework.com/)
+- [nmappers tools](https://github.com/nmmapper)
 
 ## Bots
 - [gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
@@ -122,3 +131,17 @@
 
 ## Worms
 - [How to create a Worm in python 3 | ⚠ Highly Destructive If Misused ⚠](https://www.youtube.com/watch?v=b69EJ1RWzyw)
+
+## Hash and Password Cracking
+- [Cracking MD5 hash using python](https://www.youtube.com/watch?v=qaywkxfw_8o)
+- [Decrypt MD5 Hash using Python](https://www.youtube.com/watch?v=H_Yx73upCuY)
+- [Python for Ethical Hacking | Developing a MD5 Password Cracker](https://www.youtube.com/watch?v=4AZ3keL31iA)
+- [Python EH: 23 | Password Cracking | SHA256, SHA512, MD5](https://www.youtube.com/watch?v=KfCWMo9YiUM)
+- [Create your Own Hash Cracking Tool Using Python | With Slides | Explained](https://www.youtube.com/watch?v=eHugvb5NeI4)
+- [9.2 - Learn Python: Hashlib and Salt](https://www.youtube.com/watch?v=AnZT3lKcSeM)
+
+## Reverse Shells
+- [create advanced reverse shell with python - upload and download file to target pc](https://www.youtube.com/watch?v=MVH503Mo5wI)
+- [Reverse Shell Listener with PYTHON | Like NetCat](https://www.youtube.com/watch?v=f9d0BVjcKxA)
+- [Reverse Shell In Python (Exploit Development) Part 1](https://www.youtube.com/watch?v=avvwtKAlOlM)
+- [Reverse Shell (Exploit Development) In Python Part 2](https://www.youtube.com/watch?v=bDtxQg7DRiE)
