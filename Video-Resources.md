@@ -1,6 +1,7 @@
 ## Inspiration
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 - [You suck at shell scripting: building awesome command line tools in Python for fun and profit!](https://www.youtube.com/watch?v=6OY1xFYJVxQ&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=20)
+- [Complete Python Hacking Tutorial!](https://www.youtube.com/watch?v=qattlDUVNj8&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=17)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
@@ -19,7 +20,6 @@
 
 ## Red Team Tools
 - [Python3 For Pentesting - Introduction Series](https://www.youtube.com/watch?v=UadqiHXfvsg&list=PLBf0hzazHTGM_dncTqO9l-0zUQYP0nNPU)
-
 - [Introduction #0 | Creating hacking tools | python](https://www.youtube.com/watch?v=CvCHyfugzD8&list=PLRYwL29Fme1bhuVhcvIX0lIK6VW1ZZLGW)
 
 ## Vulnerability Scanners
@@ -41,12 +41,9 @@
 ## SMTP
 - [Python Tutorial - || Create a EMAIL Bomb/Bomber || Code Walk-through || Hacking/Info-Sec ||](https://www.youtube.com/watch?v=9R0Zg3MCpUo&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A)
 
-
-- [Complete Python Hacking Tutorial!](https://www.youtube.com/watch?v=qattlDUVNj8&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=17)
-
-- [Information Gathering For Ethical Hackers](https://www.youtube.com/watch?v=-IF71thbqRE)
-- [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
+- [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
+
 - [Complete Python Hacking Course: Beginner To Advance Part 2!](https://www.youtube.com/watch?v=7T_xVBwFdJA)
 - [Best Python Hacking Course for Beginners in 2019?](https://www.youtube.com/watch?v=gBobNhgkexI)
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
@@ -63,7 +60,10 @@
 - [Responsive Web Design Tutorial (Complete Course)](https://www.youtube.com/watch?v=DLM7UsHZdIQ&t=21s)
 - [Creating my own Secure Password Manager in Python!](https://www.youtube.com/watch?v=KQjf9get6PE)
 - [gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
+
+## DNS
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
+
 - [file transfers](https://www.youtube.com/watch?v=qFVoMo6OMsQ)
 - [sockets explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
 - [Project Ideas](https://github.com/S12cybersecurity?tab=repositories)
