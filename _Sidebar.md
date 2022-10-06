@@ -7,7 +7,9 @@
 
 
 ## UI Development
+- [[ User Interaction Channels ]]
 - [[ Application Structure ]]
+- [[ Compatability ]]
 
 ## Feature Development
 - [[ Functionality Features ]]
