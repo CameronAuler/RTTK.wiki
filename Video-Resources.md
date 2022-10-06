@@ -46,9 +46,6 @@
 ## Brute Force
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
 
-
-
-- [Best Python Hacking Course for Beginners in 2019?](https://www.youtube.com/watch?v=gBobNhgkexI)
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
 - [Admin Page Finder With Python ( Hacking Tools ) | TesKill](https://www.youtube.com/watch?v=yO5eCev_ohg)
 - [Ethical Hacking Tools Python - Full Course](https://www.youtube.com/watch?v=caRbyqZmC3o)
