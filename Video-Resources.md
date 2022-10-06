@@ -74,6 +74,7 @@
 
 ## Example Tools
 - [tool example](https://github.com/arismelachroinos/lscript)
+- [tool ideas](https://github.com/nmmapper)
 
 ## SMS
 - [Hacking with SMS](https://www.youtube.com/watch?v=dSdBRrozFBc)
