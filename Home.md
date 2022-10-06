@@ -42,8 +42,3 @@ The objective of the RTTK project is to provide quick access to essential tools 
 |  |  |  |
 |  |  |  |
 | **QUIT** | Quit | Quit |
-
-
-
-- [Other tool ideas](https://osintframework.com/)
-- [Common Tools](https://sectools.org/)
