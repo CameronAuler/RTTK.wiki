@@ -1,6 +1,7 @@
 ## Inspiration
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 
+## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
 - [Hacking networks with Python // Creating malicious packets and breaking TCP/IP rules](https://www.youtube.com/watch?v=CIWD9fYmDig)
 - [Python Socket Programming Tutorial](https://www.youtube.com/watch?v=3QiPPX-KeSc)
