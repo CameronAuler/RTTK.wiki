@@ -20,6 +20,7 @@
 - [[ Squeegee ]]
 - [[ Dnum ]]
 - [[ Crack ]]
+- [[ Proxy Pong ]]
 
 ## Troubleshooting
 - [[ Troubleshooting ]]
