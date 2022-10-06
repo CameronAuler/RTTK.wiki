@@ -55,3 +55,5 @@
 - [argparse for flags](https://www.youtube.com/watch?v=DTo5-M2dRT4)
 - [ospf network map](https://www.youtube.com/watch?v=lpZCm-VbbHA)
 - [tool example](https://github.com/arismelachroinos/lscript)
+- [Hacking with SMS](https://www.youtube.com/watch?v=dSdBRrozFBc)
+- [Helpful account](https://www.youtube.com/channel/UCNmPE3nj8AukKQVkhBLHMPw/videos)
