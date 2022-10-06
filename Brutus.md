@@ -1,0 +1,2 @@
+- [password cracking list gen.](https://www.youtube.com/watch?v=Ia9ZcB9CEYw)
+- [Dictionary and Brut Force Attack](https://www.youtube.com/watch?v=4kKTb493VFI)
