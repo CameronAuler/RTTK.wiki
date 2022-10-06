@@ -42,6 +42,7 @@
 - [web trraffic](https://www.youtube.com/watch?v=rvo8nwH7ZMs)
 - [User Agent Scripting](https://www.youtube.com/watch?v=90t9WkQbQ2E)
 - [echo http request headers](https://www.youtube.com/watch?v=MllE0oJTDxs)
+- [Making multiple HTTP requests using Python (synchronous, multiprocessing, multithreading, asyncio)](https://www.youtube.com/watch?v=R4Oz8JUuM4s)
 
 ## SQL Injection
 [Just in Time MicroLesson™: Python - Exploiting SQL Injection](https://www.youtube.com/watch?v=RfY6vKkCouM)
