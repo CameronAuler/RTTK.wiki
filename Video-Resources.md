@@ -55,9 +55,9 @@
 - [Create an Advanced Keylogger in Python - Crash Course](https://www.youtube.com/watch?v=25um032xgrw)
 - [Advanced Keylogger - Send Screenshot By Mail | Learn to send attachment By Mail](https://www.youtube.com/watch?v=CvSFfStZ9oc)
 
-- [1 - Folium Intro - Web Mapping with Python Folium Basics Series](https://www.youtube.com/watch?v=stiRyR768Ig&list=PLO6KswO64zVs8qdRgduxUxdVOn1YseuVb)
-- [Python Web Scanner - Pt 01 | Programming Hacking Tools](https://www.youtube.com/watch?v=Wf8wIzFzbFU&list=PLGJe0xGh7cH35HAafEp0JWAjxO0-7qrJi)
+## Tools
 - [IANS tool](https://github.com/giovanni-iannaccone/ians)
+
 - [Password Manager in Python](https://www.youtube.com/watch?v=O8596GPSJV4)
 - [Responsive Web Design Tutorial (Complete Course)](https://www.youtube.com/watch?v=DLM7UsHZdIQ&t=21s)
 - [Creating my own Secure Password Manager in Python!](https://www.youtube.com/watch?v=KQjf9get6PE)
