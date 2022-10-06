@@ -36,9 +36,7 @@
 
 ## OSINT
 - [Code Your own Python3 OSINT Tool](https://www.youtube.com/watch?v=5FbFS1l7vyE)
-- [OSINT tools to track you down. You cannot hide.](https://www.youtube.com/watch?v=OsY32K1s51Y)
 - [Extract iPhone and Android EXIF metadata from online photos using PYTHON // OSINT with Kali Linux](https://www.youtube.com/watch?v=A_itRNhbgZk)
-- [Open-Source Intelligence (OSINT) in 5 Hours - Full Course - Learn OSINT!](https://www.youtube.com/watch?v=qwA6MmbeGNo)
 
 ## SMTP
 - [Python Tutorial - || Create a EMAIL Bomb/Bomber || Code Walk-through || Hacking/Info-Sec ||](https://www.youtube.com/watch?v=9R0Zg3MCpUo&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A)
