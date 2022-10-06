@@ -12,7 +12,6 @@
 - [Using Python to Build Dynamic Graphs with OSPF data with Visulizations](https://www.youtube.com/watch?v=JWpfrLSWr3M)
 
 ## .
-- [Building A Network Topology With PYTHON || network diagram build python || Python Network Topology](https://www.youtube.com/watch?v=PBQhbfsgmtU)
 - [Python Network Programming - TCP/IP Socket Programming Series](https://www.youtube.com/watch?v=6jteAOmdsYg&list=PLhTjy8cBISErYuLZUvVOYsR1giva2payF)
 - [Bandwidth Monitor in Python](https://www.youtube.com/watch?v=O76lnYFvbTU)
 - [Python 101 for Network Engineers](https://www.youtube.com/watch?v=m3KP--H2jNI)
