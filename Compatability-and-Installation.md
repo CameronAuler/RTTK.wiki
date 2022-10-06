@@ -1,0 +1,1 @@
+What platforms will the application be able to run on and how can the RTTK tool be installed
