@@ -13,7 +13,6 @@
 - [Using Python to Build Dynamic Graphs with OSPF data with Visulizations](https://www.youtube.com/watch?v=JWpfrLSWr3M)
 
 ## .
-- [Python 101 for Network Engineers](https://www.youtube.com/watch?v=m3KP--H2jNI)
 - [Network Programming with Python Course (build a port scanner, mailing client, chat room, DDOS)](https://www.youtube.com/watch?v=FGdiSJakIS4)
 - [Turn An Excel Sheet Into An Interactive Dashboard Using Python (Streamlit)](https://www.youtube.com/watch?v=Sb0A9i6d320)
 - [Python Automation Tutorial – How to Automate Tasks for Beginners [Full Course]](https://www.youtube.com/watch?v=s8XjEuplx_U)
