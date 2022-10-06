@@ -30,8 +30,8 @@
 - [Web Crawler](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 
 ## SQL Injection
-- [How to build a simple SQL injection scanner in Python](https://www.youtube.com/watch?v=EYIi9VA-eyA)
 
+## Sockets
 - [Python Sockets Simply Explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
 
 ## OSINT
