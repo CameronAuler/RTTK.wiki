@@ -44,6 +44,7 @@
 - [echo http request headers](https://www.youtube.com/watch?v=MllE0oJTDxs)
 
 ## SQL Injection
+[Just in Time MicroLesson™: Python - Exploiting SQL Injection](https://www.youtube.com/watch?v=RfY6vKkCouM)
 
 ## Sockets
 - [Python Sockets Simply Explained](https://www.youtube.com/watch?v=YwWfKitB8aA)
