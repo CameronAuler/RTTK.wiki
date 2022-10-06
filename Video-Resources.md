@@ -31,6 +31,7 @@
 - [Python Website Scanner Tutorial](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 - [Web Crawler](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGA8Vys-f48mAH9OKSUyav0q)
 - [Admin Page Finder With Python ( Hacking Tools ) | TesKill](https://www.youtube.com/watch?v=yO5eCev_ohg)
+- [web trraffic](https://www.youtube.com/watch?v=rvo8nwH7ZMs)
 
 ## SQL Injection
 
@@ -58,6 +59,9 @@
 
 ## Tools
 - [IANS tool](https://github.com/giovanni-iannaccone/ians)
+- [Project Ideas](https://github.com/S12cybersecurity?tab=repositories)
+- [sectools](https://sectools.org/)
+- [OSINT Framework](https://osintframework.com/)
 
 ## Bots
 - [gmail spam bot](https://www.youtube.com/watch?v=ZcoQxXze-L8)
@@ -66,7 +70,7 @@
 - [python dns enumeration](https://www.youtube.com/watch?v=SLQrbjeVrk0)
 
 
-- [Project Ideas](https://github.com/S12cybersecurity?tab=repositories)
+
 - [Thread Pools](https://www.youtube.com/watch?v=2Koubj0fF9U)
 - [arguments and flags](https://www.youtube.com/watch?v=SJ2nWs4yl9k)
 - [argparse for flags](https://www.youtube.com/watch?v=DTo5-M2dRT4)
