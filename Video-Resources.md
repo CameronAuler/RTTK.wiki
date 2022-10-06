@@ -15,9 +15,9 @@
 ## General Network
 - [Network Programming with Python Course (build a port scanner, mailing client, chat room, DDOS)](https://www.youtube.com/watch?v=FGdiSJakIS4)
 
-## .
-- [Red Team Reconnaissance Techniques](https://www.youtube.com/watch?v=BWaGnsRirtU)
+## Red Team Tools
 - [Python3 For Pentesting - Introduction Series](https://www.youtube.com/watch?v=UadqiHXfvsg&list=PLBf0hzazHTGM_dncTqO9l-0zUQYP0nNPU)
+
 - [Introduction #0 | Creating hacking tools | python](https://www.youtube.com/watch?v=CvCHyfugzD8&list=PLRYwL29Fme1bhuVhcvIX0lIK6VW1ZZLGW)
 - [Vulnerability Scanner | Building Hacking Tools Using Python](https://www.youtube.com/watch?v=NEKnpyackNk)
 - [Python Website Scanner Tutorial - 1 - Introduction Series](https://www.youtube.com/watch?v=YNzkGqcggw0&list=PL6gx4Cwl9DGBuWk2MR-drcaZAh8hdRUHq)
