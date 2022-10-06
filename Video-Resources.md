@@ -2,6 +2,8 @@
 - [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 - [You suck at shell scripting: building awesome command line tools in Python for fun and profit!](https://www.youtube.com/watch?v=6OY1xFYJVxQ&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=20)
 - [Complete Python Hacking Tutorial!](https://www.youtube.com/watch?v=qattlDUVNj8&list=PL0HkYwPRexOaRoD2jO6-0YFTTaED5Ya9A&index=17)
+- [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
+- [Complete Python Hacking Course: Beginner To Advance Part 2!](https://www.youtube.com/watch?v=7T_xVBwFdJA)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
@@ -43,9 +45,9 @@
 
 ## Brute Force
 - [Complete SSH & FTP Hacking Course!](https://www.youtube.com/watch?v=3zP0lq7XiO8)
-- [Website Penetration Testing With Python](https://www.youtube.com/watch?v=kpiGBn96go0)
 
-- [Complete Python Hacking Course: Beginner To Advance Part 2!](https://www.youtube.com/watch?v=7T_xVBwFdJA)
+
+
 - [Best Python Hacking Course for Beginners in 2019?](https://www.youtube.com/watch?v=gBobNhgkexI)
 - [i created malware with Python (it's SCARY easy!!)](https://www.youtube.com/watch?v=UtMMjXOlRQc)
 - [Admin Page Finder With Python ( Hacking Tools ) | TesKill](https://www.youtube.com/watch?v=yO5eCev_ohg)
