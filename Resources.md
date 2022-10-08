@@ -120,6 +120,7 @@
 - [How To Anonymize Your Python Requests With Tor](https://www.youtube.com/watch?v=wJfa0qEzpJc&t=329s)
 - [Create your own secure VPN!](https://www.youtube.com/watch?v=MZR3URiMY90)
 - [setup a FREE VPN server in the cloud (AWS)](https://www.youtube.com/watch?v=m-i2JBtG4FE)
+- [Create a HTTP Proxy Using Python | Hack Ed](https://www.youtube.com/watch?v=Lhxwh30kqQ0)
 
 ## Packet Manipulation
 - [Scapy - Packet Manipulation & Sniffing](https://www.youtube.com/watch?v=LvaII2PEwcQ)
