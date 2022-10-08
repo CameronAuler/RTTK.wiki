@@ -48,6 +48,7 @@
 - [echo http request headers](https://www.youtube.com/watch?v=MllE0oJTDxs)
 - [Making multiple HTTP requests using Python (synchronous, multiprocessing, multithreading, asyncio)](https://www.youtube.com/watch?v=R4Oz8JUuM4s)
 - [Login To Any Website using Python and Requests](https://www.youtube.com/watch?v=bM50i7sKwwM)
+- [#Sherlock Project with #Python -- Search Sites for User Names | #180 (Cyber Security #7)](https://www.youtube.com/watch?v=d_mn_L6WgPY)
 
 ## SQL Injection
 [Just in Time MicroLesson™: Python - Exploiting SQL Injection](https://www.youtube.com/watch?v=RfY6vKkCouM)
