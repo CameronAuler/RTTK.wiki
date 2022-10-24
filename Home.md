@@ -9,6 +9,7 @@ The objective of the RTTK project is to provide quick access to essential tools 
 - Local File inclusion
 - X scripting
 - web enumeration
+- Data manipulation / steganography
 
 ### RTTK Application Breakdown
 | Classification | Tool | tool type |
