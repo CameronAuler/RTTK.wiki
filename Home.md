@@ -3,8 +3,8 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 ## Documentation Index
 | **Tools** | *Tool Description* | **Features** | *Feature Description* | **Functionality** | *Functionality Description* |
 | ----- | ---------------- | -------- | -------------------- | ------------- | ------------------------- |
-| [[ Net Scan ]] | Network/host/port scanner, Nmap in Python. | [[ Terminal Functionality ]] |  | [[ Application Structure ]] | Menu navigation, command hierarchy, tool operations. |
-| [[ Brutus ]] | Brute force SSH, FTP, SMTP, etc. | [[ Terminal UI ]] |  | [[ Compatability and Installation ]] | RTTK installation and system/environment dependencies. |
+| [[ Net Scan ]] | Network/host/port scanner, Nmap in Python. | [[ Terminal Functionality ]] | Passing arguments through the system CLI. | [[ Application Structure ]] | Menu navigation, command hierarchy, tool operations. |
+| [[ Brutus ]] | Brute force SSH, FTP, SMTP, etc. | [[ Terminal UI ]] | An embedded shell in the system CLI. | [[ Compatability and Installation ]] | RTTK installation and system/environment dependencies. |
 | [[ Squeegee ]] | Web/text crawling, web/text scraping. | [[ Multi-threading ]] |
 | [[ Dnum ]] | DNS enumeration IP's, domain names, DNS exfiltration. |
 | [[ Crack ]] | Password cracking, unhashing, unshadowing, wordlist generation. |
