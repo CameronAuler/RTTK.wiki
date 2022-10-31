@@ -18,7 +18,7 @@
 ## Features
 - [[ Terminal Functionality ]]
 - [[ Terminal UI ]]
-- [[ Functionality Features ]]
+- [[ Multi-threading ]]
 
 ## Functionality
 - [[ Application Structure ]]
