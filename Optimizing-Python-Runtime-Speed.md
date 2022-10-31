@@ -1,3 +1,0 @@
-- [list comprehension for speed](https://www.quora.com/Which-is-faster-for-or-while-loop-in-Python?share=1)
-- [NumPy Documentation](https://numpy.org/doc/stable/)
-- [Thread Pools](https://www.youtube.com/watch?v=2Koubj0fF9U)
