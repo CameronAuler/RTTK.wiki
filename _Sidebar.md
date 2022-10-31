@@ -11,10 +11,12 @@
 - [[ Application Structure ]]
 - [[ Compatability and Installation ]]
 
-## Feature Development
+## Features
+- [[ Terminal Functionality ]]
+- [[ Terminal UI ]]
 - [[ Functionality Features ]]
 
-## Tool Development
+## Tools
 - [[ Net Scan ]]
 - [[ Brutus ]]
 - [[ Squeegee ]]
