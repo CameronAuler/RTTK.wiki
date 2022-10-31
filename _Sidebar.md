@@ -2,6 +2,7 @@
 
 ## Research and Design
 - [[ Resources ]]
+- [[ Troubleshooting ]]
 
 ## Tools
 - [[ Net Scan ]]
@@ -23,6 +24,3 @@
 ## Functionality
 - [[ Application Structure ]]
 - [[ Compatability and Installation ]]
-
-## Troubleshooting
-- [[ Troubleshooting ]]
