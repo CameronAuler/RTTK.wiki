@@ -8,7 +8,7 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | [[ Squeegee ]] | Web/text crawling, web/text scraping. | [[ Multi-threading ]] |
 | [[ Dnum ]] | DNS enumeration IP's, domain names, DNS exfiltration. |
 | [[ Crack ]] | Password cracking, unhashing, unshadowing, wordlist generation. |
-| [[ Proxy Pong ]] | Ptoxy rotation, bounces Connection between proxies. |
+| [[ Proxy Pong ]] | Proxy rotation, bounces Connection between proxies. |
 | [[ Vscan ]] |
 | [[ Sinject ]] |
 | [[ Commander ]] |
