@@ -1,4 +1,4 @@
-# [[ Home ]]
+### [[ Home ]]
 
 ## Research and Design
 - [[ Resources ]]
