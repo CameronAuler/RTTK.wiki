@@ -14,7 +14,7 @@
 - [[ Vscan ]]
 - [[ Sinject ]]
 - [[ Commander ]]
-- [[  ]]
+- [[ Tool Ideas ]]
 
 ## Features
 - [[ Terminal Functionality ]]
