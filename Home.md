@@ -3,8 +3,8 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 ## Documentation Index
 | **Tools** | *Tool Description* | **Features** | *Feature Description* | **Functionality** | *Functionality Description* |
 | ----- | ---------------- | -------- | -------------------- | ------------- | ------------------------- |
-| [[ Net Scan ]] |
-| [[ Brutus ]] |
+| [[ Net Scan ]] |  | [[ Terminal Functionality ]] |
+| [[ Brutus ]] |  | [[ Terminal UI ]] |
 | [[ Squeegee ]] |
 | [[ Dnum ]] |
 | [[ Crack ]] |
