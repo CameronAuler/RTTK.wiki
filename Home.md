@@ -2,6 +2,9 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 
 | Type | 1 | 2 | 3 | 4 | 5 | 6 |
 | ---- | - | - | - | - | - | - |
+| Functionality |
+| Features |
+| Tools |
 
 ## Functionality
 | Name | Description |
