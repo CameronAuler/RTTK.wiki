@@ -4,13 +4,13 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | **Tools** | *Tool Description* | **Features** | *Feature Description* | **Functionality** | *Functionality Description* |
 | ----- | ---------------- | -------- | -------------------- | ------------- | ------------------------- |
 | [[ Net Scan ]] | *Network/host/port scanner, Nmap in Python.* | [[ Terminal Functionality ]] | *Passing arguments through the system CLI.* | [[ Application Structure ]] | *Menu navigation, command hierarchy, tool operations.* |
-| [[ Brutus ]] | Brute force SSH, FTP, SMTP, etc. | [[ Terminal UI ]] | An embedded shell in the system CLI. | [[ Compatability and Installation ]] | RTTK installation and system/environment dependencies. |
-| [[ Squeegee ]] | Web/text crawling, web/text scraping. | [[ Multi-threading ]] | Disperses processes to multiple active threads. |
-| [[ Dnum ]] | DNS enumeration IP's, domain names, DNS exfiltration. |
-| [[ Crack ]] | Password cracking, unhashing, unshadowing, wordlist generation. |
-| [[ Proxy Pong ]] | Proxy rotation, bounces Connection between proxies. |
-| [[ Vscan ]] | Vulnerability scanner, SSH, web, SCP, etc. |
-| [[ Sinject ]] | SQL/command injection. |
+| [[ Brutus ]] | Brute force SSH, FTP, SMTP, etc. | [[ Terminal UI ]] | An embedded shell in the system CLI. | [[ Compatability and Installation ]] | *RTTK installation and system/environment dependencies.* |
+| [[ Squeegee ]] | *Web/text crawling, web/text scraping.* | [[ Multi-threading ]] | *Disperses processes to multiple active threads.* |
+| [[ Dnum ]] | *DNS enumeration IP's, domain names, DNS exfiltration.* |
+| [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation.* |
+| [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies.* |
+| [[ Vscan ]] | *Vulnerability scanner, SSH, web, SCP, etc.* |
+| [[ Sinject ]] | *SQL/command injection.* |
 | [[ Commander ]] |
 
 ## Other Documentation
