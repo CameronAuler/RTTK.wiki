@@ -16,7 +16,7 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 ## Other Documentation
 | Name | Description |
 | ---- | ----------- |
-| [[ Resources ]] | All of the resources that were used to create the RTTK. |
+| [[ Resources ]] | *All of the resources that were used to create the RTTK including mostly videos but also articles about Python functionality and capability relating to specific cybersecurity topics or actions. |
 | [[ Troubleshooting ]] | All of the problems we encountered while developing the RTTK and how we fixed them. |
 
 ### Tools being added . . .
