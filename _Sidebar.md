@@ -7,7 +7,6 @@
 
 
 ## Functionality
-- [[ User Interaction Channels ]]
 - [[ Application Structure ]]
 - [[ Compatability and Installation ]]
 
