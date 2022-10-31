@@ -1,1 +1,1 @@
-**The RTTK project.** -creators **Cameron Auler & Caleb Desruisseaux** -Date **Fall 2022**
+**The RTTK project.**     creators: **Cameron Auler & Caleb Desruisseaux**     Date Created: **Fall 2022**
