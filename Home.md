@@ -9,8 +9,8 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | [[ Dnum ]] | DNS enumeration IP's, domain names, DNS exfiltration. |
 | [[ Crack ]] | Password cracking, unhashing, unshadowing, wordlist generation. |
 | [[ Proxy Pong ]] | Proxy rotation, bounces Connection between proxies. |
-| [[ Vscan ]] |
-| [[ Sinject ]] |
+| [[ Vscan ]] | Vulnerability scanner, SSH, web, SCP, etc. |
+| [[ Sinject ]] | SQL/command injection. |
 | [[ Commander ]] |
 
 ## Other Documentation
