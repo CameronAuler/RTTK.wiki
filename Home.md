@@ -3,7 +3,7 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 ## Documentation Index
 | **Tools** | *Tool Description* | **Features** | *Feature Description* | **Functionality** | *Functionality Description* |
 | ----- | ---------------- | -------- | -------------------- | ------------- | ------------------------- |
-| [[ Net Scan ]] |  | [[ Terminal Functionality ]] |  | [[ Application Structure ]] | Menu navigation, command hierarchy, tool operations. |
+| [[ Net Scan ]] | Network/host/port scanner, Nmap in Python. | [[ Terminal Functionality ]] |  | [[ Application Structure ]] | Menu navigation, command hierarchy, tool operations. |
 | [[ Brutus ]] |  | [[ Terminal UI ]] |  | [[ Compatability and Installation ]] | RTTK installation and system/environment dependencies. |
 | [[ Squeegee ]] |  | [[ Multi-threading ]] |
 | [[ Dnum ]] |
