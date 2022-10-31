@@ -18,14 +18,3 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | ---- | ----------- |
 | [[ Resources ]] | *All of the resources that were used to create the RTTK including mostly videos but also articles about Python functionality and capability relating to specific cybersecurity topics or actions.* |
 | [[ Troubleshooting ]] | *All of the problems we encountered while developing the RTTK and how we fixed them.* |
-
-### Tools being added . . .
-- DRE: DNS Resolution Enumeration
-- MITM :
-- port information gathering(shadowfax OSINT) *port ssl*
-- sql injection
-- command injection
-- Local File inclusion
-- X scripting
-- web enumeration
-- Data manipulation / steganography
