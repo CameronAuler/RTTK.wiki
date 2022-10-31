@@ -6,16 +6,6 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | Features |
 | Functionality |
 
-- [[ Net Scan ]]
-- [[ Brutus ]]
-- [[ Squeegee ]]
-- [[ Dnum ]]
-- [[ Crack ]]
-- [[ Proxy Pong ]]
-- [[ Vscan ]]
-- [[ Sinject ]]
-- [[ Commander ]]
-
 ## Other Documentation
 | Name | Description |
 | ---- | ----------- |
