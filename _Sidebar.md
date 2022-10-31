@@ -3,16 +3,6 @@
 ## Research and Design
 - [[ Resources ]]
 
-
-## Functionality
-- [[ Application Structure ]]
-- [[ Compatability and Installation ]]
-
-## Features
-- [[ Terminal Functionality ]]
-- [[ Terminal UI ]]
-- [[ Functionality Features ]]
-
 ## Tools
 - [[ Net Scan ]]
 - [[ Brutus ]]
@@ -24,6 +14,15 @@
 - [[ Sinject ]]
 - [[ Commander ]]
 - [[  ]]
+
+## Features
+- [[ Terminal Functionality ]]
+- [[ Terminal UI ]]
+- [[ Functionality Features ]]
+
+## Functionality
+- [[ Application Structure ]]
+- [[ Compatability and Installation ]]
 
 ## Troubleshooting
 - [[ Troubleshooting ]]
