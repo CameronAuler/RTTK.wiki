@@ -29,3 +29,6 @@
 
 ## Troubleshooting
 - [[ Troubleshooting ]]
+
+## Resources
+- [[ Resources ]]
