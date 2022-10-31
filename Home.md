@@ -16,6 +16,8 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 ## Other Documentation
 | Name | Description |
 | ---- | ----------- |
+| [[ Resources ]] | All of the resources that were used to create the RTTK. |
+| [[ Troubleshooting ]] | All of the problems we encountered while developing the RTTK and how we fixed them. |
 
 ### Tools being added . . .
 - DRE: DNS Resolution Enumeration
