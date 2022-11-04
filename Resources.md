@@ -5,7 +5,6 @@
 - [Complete Python Hacking Course: Beginner To Advance Part 2!](https://www.youtube.com/watch?v=7T_xVBwFdJA)
 - [Helpful account](https://www.youtube.com/channel/UCNmPE3nj8AukKQVkhBLHMPw/videos)
 - [Ethical Hacking With Python](https://www.youtube.com/playlist?list=PLHGPBKzD9DYU10VM6xcVoDSSVzt2MNdKf)
-- [Blackhat Python](https://www.youtube.com/playlist?list=PLk6vOUIjcauWAzYx5zn5JTnDL9R-Osk_H)
 - [Malware with Python Series](https://www.youtube.com/playlist?list=PL8KnQ7ULK8egs86oy1gRRa21CGDrEefPw)
 - [Python Malware/Hacking Tutorials](https://www.youtube.com/playlist?list=PLrdeBRwgL0ToNwDbvkpV2Ss-yjCKDo-Zl)
 - [PYTHON FOR PENETRATION TESTING - 1 | PYTHON TOOLS | SCRIPTING WITH PYTHON | PENTESTING WITH PYTHON](https://www.youtube.com/watch?v=ZnjWFCU5O2U&list=PLNtEViV_C8qgyZUThNZRe5JBxK9IZw-WQ)
