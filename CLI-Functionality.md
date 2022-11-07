@@ -5,9 +5,11 @@ The CLI functionality aspect of the RTTK project refers to commands passed throu
 ## Documentation
 Running the `rttk.py` script alone will run RTTK in shell mode.
 
-windows: `python rttk.py`
+```
+windows: python rttk.py
 
-Linux: `python3 rttk.py`
+Linux: python3 rttk.py
 
-Mac: Install Windows or Linux. Just kidding `python rttk.py`
+Mac: python rttk.py
+```
 > For any issues running a python program on any of these systems visit the [CSDEV.py Python troubleshooting page](https://github.com/CameronAuler/CSDEV.py/wiki/Python-Troubleshooting) for a possible fix.
