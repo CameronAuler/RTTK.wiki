@@ -17,8 +17,8 @@
 - [[ Tool Ideas ]]
 
 ## Features
-- [[ Terminal Functionality ]]
-- [[ Terminal UI ]]
+- [[ CLI Functionality ]]
+- [[ Shell Functionality ]]
 - [[ Multi-threading ]]
 
 ## Functionality
