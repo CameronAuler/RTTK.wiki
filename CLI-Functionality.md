@@ -15,13 +15,10 @@ Mac: python rttk.py
 > For any issues running a python program on any of these systems visit the [CSDEV.py Python troubleshooting page](https://github.com/CameronAuler/CSDEV.py/wiki/Python-Troubleshooting) for a possible fix.
 
 ## CLI Tool Functionality
-To run RTTK tools from the CLI, simply pass the tool command or the abbreviated tool command after the initial `rttk.py` file.
+To run RTTK tools from the CLI, simply pass the tool command or the abbreviated tool command after the initial `rttk.py` file. Running tools without flags will prompt the tools shell which will ask the user for more information about what they are trying to use the tool for.
 
 ```
 python rttk.py nscan
-```
 or
-
-```
 python rttk.py ns
 ```
