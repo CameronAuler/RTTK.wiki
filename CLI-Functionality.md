@@ -19,6 +19,5 @@ To run RTTK tools from the CLI, simply pass the tool command or the abbreviated 
 
 ```
 python rttk.py nscan
-or
 python rttk.py ns
 ```
