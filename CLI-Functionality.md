@@ -7,9 +7,7 @@ Running the `rttk.py` script alone will run RTTK in shell mode. RTTK can also be
 
 ```
 windows: python rttk.py
-
 Linux: python3 rttk.py
-
 Mac: python rttk.py
 ```
 > For any issues running a python program on any of these systems visit the [CSDEV.py Python troubleshooting page](https://github.com/CameronAuler/CSDEV.py/wiki/Python-Troubleshooting) for a possible fix.
