@@ -6,8 +6,11 @@ The CLI functionality aspect of the RTTK project refers to commands passed throu
 Running the `rttk.py` script alone will run RTTK in shell mode. RTTK can also be run by passing the true path of the `rttk.py` to the CLI, no `python` initialization statement is needed.
 
 ```
-windows: python rttk.py
-Linux: python3 rttk.py
+C:\RTTK\code> python rttk.py
+
+┌──(user㉿kali)-[~]
+└─$ python3 rttk.py
+
 Mac: python rttk.py
 ```
 > For any issues running a python program on any of these systems visit the [CSDEV.py Python troubleshooting page](https://github.com/CameronAuler/CSDEV.py/wiki/Python-Troubleshooting) for a possible fix.
