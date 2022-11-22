@@ -8,6 +8,7 @@
 - [Malware with Python Series](https://www.youtube.com/playlist?list=PL8KnQ7ULK8egs86oy1gRRa21CGDrEefPw)
 - [Python Malware/Hacking Tutorials](https://www.youtube.com/playlist?list=PLrdeBRwgL0ToNwDbvkpV2Ss-yjCKDo-Zl)
 - [PYTHON FOR PENETRATION TESTING - 1 | PYTHON TOOLS | SCRIPTING WITH PYTHON | PENTESTING WITH PYTHON](https://www.youtube.com/watch?v=ZnjWFCU5O2U&list=PLNtEViV_C8qgyZUThNZRe5JBxK9IZw-WQ)
+- [cyber tools](https://www.youtube.com/watch?v=FGdiSJakIS4&t=2533s)
 
 ## Automation
 - [Automating Pentesting With Python - A Real Example](https://www.youtube.com/watch?v=S01ePM8f5WI)
@@ -25,6 +26,7 @@
 - [Network Programming with Python Course (build a port scanner, mailing client, chat room, DDOS)](https://www.youtube.com/watch?v=FGdiSJakIS4)
 - [Python WiFi](https://www.youtube.com/watch?v=SzYKzAHsdMg)
 - [python nmap](https://www.youtube.com/watch?v=K9GgOed2M68)
+- [Coding - Network Scanner in Python | Offensive Python Tutorial 6](https://www.youtube.com/watch?v=INyRpQzEEbc)
 
 ## DoS
 - [Python Network Hacking with Kali Linux and Scapy = attack one!](https://www.youtube.com/watch?v=YKxKnVE5FaE)
