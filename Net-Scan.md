@@ -7,6 +7,13 @@ The ***Service Scan*** gives the service that each port in a given scan is using
 
 The ***ARP Scan*** utilizes the ARP protocol to attempt to . . .
 
+## Other Scans
+- [Python Network Scanner](https://www.tutorialspoint.com/python_penetration_testing/python_penetration_testing_network_scanner.htm)
+
 ## Scapy ARP scan resources
 - [Examples](https://www.programcreek.com/python/example/103593/scapy.all.srp)
 - [Video](https://www.youtube.com/watch?v=INyRpQzEEbc)
+
+## Service Scan Resources
+- [Finding a service name, given the port and protocol](https://subscription.packtpub.com/book/networking-and-servers/9781786463999/1/ch01lvl1sec06/finding-a-service-name-given-the-port-and-protocol)
+- [Getservbyport() - Get Service Name From Port Number Using Python](https://pythontic.com/modules/socket/getservbyport)
