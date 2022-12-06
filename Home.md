@@ -1,7 +1,7 @@
 The RTTK project, also known as the red team toolkit is the swiss army knife of hacking tools offering many capabilities including vulnerability and port scans, reverse shells, DNS enumeration, ARP poisoning, Man in the Middle, etc. The objective of the RTTK project is to provide quick access to essential tools for red team members to be able to maintain a high level of efficiency during their cyber excursions. Although, this tool may come in handy for a variety of different projects and jobs. For more information on each of the tools reference the document index below.
 
 ## Documentation Index
-| **Tools** | *Tool Description* | **Features** | *Feature Description* | **Functionality** | *Functionality Description* |
+| **Tools** | *Tool Description* | *Tool Status* | **Features** | *Feature Description* | *Feature Status* | **Utility** | *Utility Description* | *Utility Status* |
 | ----- | ---------------- | -------- | -------------------- | ------------- | ------------------------- |
 | [[ Net Scan ]] | *Network/host/port scanner, Nmap in Python.* | [[ CLI Functionality ]] | *Passing arguments through the system CLI.* | [[ Application Structure ]] | *Menu navigation, command hierarchy, tool operations.* |
 | [[ Brutus ]] | *Brute force SSH, FTP, SMTP, etc.* | [[ Shell Functionality ]] | *An embedded shell in the system CLI.* | [[ Compatability and Installation ]] | *RTTK installation and system/environment dependencies.* |
