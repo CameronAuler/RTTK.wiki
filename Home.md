@@ -22,8 +22,8 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | [[ Notes ]] | *The notes functionality will allow users to save any loot that they find directly to an organized directory where RTTK will format results in an organized and easily readable format. This will make collecting loot more efficient and it will all be stored in one directory where it can easily be referenced for reports or for later use.* | Started |
 | [[ Custom Tool Plugins ]] | *RTTK will not have every tool that red team members need for every situation. The tool plugins feature will allow users to create their own Python tools using a specific structural format that will allow them to add the tool to their RTTK environment.* | Not Started |
 
-## Utility Documentation Index
-| **Utility** | *Utility Description* | *Utility Status* |
+## Functionality Documentation Index
+| **Functionality** | *Functionality Description* | *Functionality Status* |
 | ----------- | --------------------- | ---------------- |
 | [[ Application Structure ]] | *Menu navigation, command hierarchy, tool operations.* | Completed |
 | [[ Compatability and Installation ]] | *RTTK installation and system/environment dependencies.* |
