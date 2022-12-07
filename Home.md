@@ -3,7 +3,7 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 ## Tool Documentation Index
 | **Tool** | *Tool Description* | *Tool Status* |
 | -------- | ------------------ | ------------- |
-| [[ Net Scan ]] | *Network/host/port scanner, Nmap in Python.* | In Progress |
+| [[ Net Scan ]] | *Network and host scanner with multiple* | Near Completion |
 | [[ Brutus ]] | *Brute force SSH, FTP, SMTP, etc.* | In Progress |
 | [[ Squeegee ]] | *Web/text crawling, web/text scraping.* |
 | [[ Dnum ]] | *DNS enumeration: IP's, domain names, DNS exfiltration.* |
