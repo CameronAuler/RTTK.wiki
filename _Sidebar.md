@@ -24,6 +24,7 @@
 - [[ Shell Functionality ]]
 - [[ RTTK Tools Package ]]
 - [[ Multi-threading ]]
+- [[ Notes ]]
 
 ## Functionality
 - [[ Application Structure ]]
