@@ -15,8 +15,8 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 ## Feature Documentation Index
 | **Feature** | *Feature Description* | *Feature Status* |
 | ----------- | --------------------- | ---------------- |
-| [[ CLI Functionality ]] | *RTTK can be used by referencing the RTTK tools directly and passing arguments to the system CLI. We plan on having `.deb` file support for quick installation and ease of use. Instead of inputting a command such as `python3 rttk.py ns TCP 10.0.0.215 0-1000` users will be able to shorten the command to `rttk ns TCP 10.0.0.215 0-1000`* | Completed |
-| [[ Shell Functionality ]] | *An embedded shell in the system CLI.* | Completed |
+| [[ CLI Functionality ]] | *RTTK can be used by referencing the RTTK tools directly and passing arguments to the system CLI. We plan on having `.deb` file support for quick installation and ease of use. Instead of inputting a command such as `python3 rttk.py ns TCP 10.0.0.215 0-1000` users will be able to shorten the command to `rttk ns TCP 10.0.0.215 0-1000`.* | Completed |
+| [[ Shell Functionality ]] | *For new users or for users who require guidance while using the RTTK project, running the RTTK command without any other flag inputs will run an embedded shell in the system CLI which will show menus, available tools, and documentation.* | Completed |
 | [[ Multi-threading ]] | *Disperses processes to multiple active threads.* | Completed |
 
 ## Utility Documentation Index
