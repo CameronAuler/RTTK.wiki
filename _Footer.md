@@ -1,1 +1,1 @@
-**The RTTK project.**     creators: **Cameron Auler & Caleb Desruisseaux**     Date Created: **Fall 2022**
+**The RTTK project is an opensource project. This project is also progressing in conjunction with the [CSDEV.py Repository](https://github.com/CameronAuler/CSDEV.py/wiki) which is dedicated to teaching Python software development.** creators: **Cameron Auler & Caleb Desruisseaux** Date Created: **Fall 2022**
