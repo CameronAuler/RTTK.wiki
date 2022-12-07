@@ -1,7 +1,11 @@
-The Net Scan tool utilizes Python Network/Socket programming along with the Python Scapy package to scan networks for hosts and hosts for open ports and their corresponding services. Similar to Nmap Net Scan supports numerous types of scans that users can use to get a good understanding of target networks and possible footholds on target systems.
+The Net Scan tool utilizes Python Network/Socket programming along with the Python Scapy package to scan networks for hosts and scan hosts for open ports and their corresponding services. Similar to Nmap Net Scan supports numerous types of scans that users can use to better understand target networks and possible footholds on target systems.
 
 ## TCP Scan
-The ***TCP scan*** utilizes the TCP protocol to attempt to establish a 3-way handshake with each port on the target system. By utilizing Python multi-processing, specifically 
+The ***TCP scan*** utilizes the TCP protocol to attempt to establish a 3-way handshake with each port on the target system. By using Python multi-processing, specifically the [thread pooling](https://github.com/CameronAuler/RTTK/wiki/Multi-threading) functionality, the TCP scan is exponentially faster than using individual threads like most other TCP scans.
+
+***While multi-threading is set up for Net Scan, adjustments were made to the thread pooling function which resulted in bugs related to the TCP scan working with multi-threaded functionality. We are currently working on fixing these bugs.***
+
+The Net Scan TCP scan takes a host address such as `10.0.0.215` and a range of ports such as `0-10000`. Eventually, different optional flags will be included that will allow users to further customize scans. These flags will include a service flag which will combine the TCP scan and the service scan as one result, a verbosity flag, a timeout flag to control the length of the connection timeout, and more.
 
 ## Service Scan
 The ***Service Scan*** gives the service that each port in a given scan is using.
