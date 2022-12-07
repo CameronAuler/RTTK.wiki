@@ -5,7 +5,8 @@
 - [[ Resources ]]
 - [[ Troubleshooting ]]
 
-## [[ Testing Environment ]]
+## Testing Environment
+- [[ Testing Environment Setup ]]
 
 ## Tools
 - [[ Net Scan ]]
