@@ -25,6 +25,7 @@
 - [[ RTTK Tools Package ]]
 - [[ Multi-threading ]]
 - [[ Notes ]]
+- [[ Custom Tool Plugins ]]
 
 ## Functionality
 - [[ Application Structure ]]
