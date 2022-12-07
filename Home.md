@@ -6,11 +6,11 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | [[ Net Scan ]] | *Network and host scanner with support for multiple different protocols currently including `ARP` and `TCP`. UDP will be added along with other features including a service scan which is currently in development.* | Near Completion |
 | [[ Brutus ]] | *Brute force for `SSH`, `FTP`, `SMTP`, etc. Similar to John the Ripper, this tool can be run against authentication services to determine information about the services/backend and find potential active credentials.* | In Progress |
 | [[ Squeegee ]] | *Web/text crawling, web/text scraping. similar to the `cewl` utility except it will be more accurate with keyword identification and word list generation.* | In Progress |
-| [[ Dnum ]] | *DNS enumeration: IPs, domain names, and DNS exfiltration. Allows users to identify hostnames and domains in a target network.* | Near Completion |
+| [[ Dnum ]] | *DNS enumeration utility that retrieves DNS information about IPs, domain names, and DNS exfiltration. Allows users to identify hostnames and domains in a target network.* | Near Completion |
 | [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation. Users will be able to do anything in terms of hashing, hash cracking, and password manipulation.* | Started |
 | [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies. Allows users to stay anonymous during cyber excursions.* | Started |
-| [[ Vscan ]] | *Vulnerability scanner that can scan code, `SSH`, web, `SCP`, and other services.* | Not Started |
-| [[ Sinject ]] | *SQL/command injection and general command injection functionality.* | Not Started |
+| [[ Vscan ]] | *Vulnerability scanner that can scan code, `SSH`, web, `SCP`, and other services. This tool will support scans for numerous types of vulnerabilities, however, we cannot cover every situation so we plan on having this tool accept user scripts and payloads to do custom scans against specific targets.* | Not Started |
+| [[ Sinject ]] | *SQL/command injection and general command injection functionality. This tool is similar to SQL map accept it will cover a lot more than just SQL injection.* | Not Started |
 | [[ Commander ]] |  | Not Started |
 
 ## Feature Documentation Index
