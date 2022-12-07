@@ -7,9 +7,9 @@
 
 ## Tools
 - [[ Net Scan ]]
+- [[ Dnum ]]
 - [[ Brutus ]]
 - [[ Squeegee ]]
-- [[ Dnum ]]
 - [[ Crack ]]
 - [[ Proxy Pong ]]
 - [[ Vscan ]]
