@@ -1,10 +1,12 @@
 The Net Scan tool utilizes Python Network/Socket programming along with the Python Scapy package to scan networks for hosts and hosts for open ports and their corresponding services. Similar to Nmap Net Scan supports numerous types of scans that users can use to get a good understanding of target networks and possible footholds on target systems.
 
-## Features
+## TCP Scan
 The ***TCP scan*** utilizes the TCP protocol to attempt to establish a 3-way handshake with each port on the target system.
 
+## Service Scan
 The ***Service Scan*** gives the service that each port in a given scan is using.
 
+## Arp Scan
 The ***ARP Scan*** utilizes the ARP protocol to attempt to . . .
 
 ## Other Scans
