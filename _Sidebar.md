@@ -14,8 +14,6 @@
 - [[ Proxy Pong ]]
 - [[ Vscan ]]
 - [[ Sinject ]]
-- [[ Commander ]]
-- [[ Tool Ideas ]]
 
 ## Features
 - [[ CLI Functionality ]]
