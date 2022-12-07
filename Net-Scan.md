@@ -7,6 +7,8 @@ The ***TCP scan*** utilizes the TCP protocol to attempt to establish a 3-way han
 
 The Net Scan TCP scan takes a host address such as `10.0.0.215` and a range of ports such as `0-10000`. Eventually, different optional flags will be included that will allow users to further customize scans. These flags will include a service flag which will combine the TCP scan and the service scan as one result, a verbosity flag, a timeout flag to control the length of the connection timeout, and more.
 
+Example Command: `python3 rttk.py ns TCP 10.0.0.215 0-10000`
+
 ## Service Scan
 The ***Service Scan*** gives the service that each port in a given scan is using.
 
