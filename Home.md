@@ -5,13 +5,13 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | -------- | ------------------ | ------------- |
 | [[ Net Scan ]] | *Network and host scanner with support for multiple different protocols currently including `ARP` and `TCP`. UDP will be added along with other features including a service scan which is currently in development.* | Near Completion |
 | [[ Brutus ]] | *Brute force SSH, FTP, SMTP, etc.* | In Progress |
-| [[ Squeegee ]] | *Web/text crawling, web/text scraping.* |
-| [[ Dnum ]] | *DNS enumeration: IP's, domain names, DNS exfiltration.* |
-| [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation.* |
-| [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies.* |
-| [[ Vscan ]] | *Vulnerability scanner, SSH, web, SCP, etc.* |
-| [[ Sinject ]] | *SQL/command injection.* |
-| [[ Commander ]] |  |
+| [[ Squeegee ]] | *Web/text crawling, web/text scraping.* | In Progress |
+| [[ Dnum ]] | *DNS enumeration: IPs, domain names, and DNS exfiltration.* | Near Completion |
+| [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation.* | Started |
+| [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies.* | Started |
+| [[ Vscan ]] | *Vulnerability scanner, SSH, web, SCP, etc.* | Not Started |
+| [[ Sinject ]] | *SQL/command injection.* | Not Started |
+| [[ Commander ]] |  | Not Started |
 
 ## Feature Documentation Index
 | **Feature** | *Feature Description* | *Feature Status* |
