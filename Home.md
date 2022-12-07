@@ -10,8 +10,7 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation. Users will be able to do anything in terms of hashing, hash cracking, and password manipulation.* | Started |
 | [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies. Allows users to stay anonymous during cyber excursions.* | Started |
 | [[ Vscan ]] | *Vulnerability scanner that can scan code, `SSH`, web, `SCP`, and other services. This tool will support scans for numerous types of vulnerabilities, however, we cannot cover every situation so we plan on having this tool accept user scripts and payloads to do custom scans against specific targets.* | Not Started |
-| [[ Sinject ]] | *SQL/command injection and general command injection functionality. This tool is similar to SQL map accept it will cover a lot more than just SQL injection.* | Not Started |
-| [[ Commander ]] |  | Not Started |
+| [[ Sinject ]] | *SQL/command injection and general command injection functionality. This tool is similar to SQL map except it will cover a lot more than just SQL injection.* | Not Started |
 
 ## Feature Documentation Index
 | **Feature** | *Feature Description* | *Feature Status* |
