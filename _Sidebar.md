@@ -22,6 +22,7 @@
 ## Features
 - [[ CLI Functionality ]]
 - [[ Shell Functionality ]]
+- [[ RTTK Tools Package ]]
 - [[ Multi-threading ]]
 
 ## Functionality
