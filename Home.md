@@ -17,10 +17,10 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | ----------- | --------------------- | ---------------- |
 | [[ CLI Functionality ]] | *RTTK can be used by referencing the RTTK tools directly and passing arguments to the system CLI. We plan on having `.deb` file support for quick installation and ease of use. Instead of inputting a command such as `python3 rttk.py ns TCP 10.0.0.215 0-1000` users will be able to shorten the command to `rttk ns TCP 10.0.0.215 0-1000`.* | Completed |
 | [[ Shell Functionality ]] | *For new users or for users who require guidance while using the RTTK project, running the RTTK command without any other flag inputs will run an embedded shell in the system CLI which will show menus, available tools, and documentation.* | Completed |
-| [[ Notes ]] | *The notes functionality will allow users to save any loot that they find directly to an organized directory where RTTK will format results in an organized and easily readable format. This will make collecting loot more efficient and it will all be stored in one directory where it can easily be referenced for reports or for later use.* | Started |
 | [[ RTTK Tools Package ]] | *While the RTTK tools are neatly organized within the RTTK application structure, the tools themselves can be used on a stand-alone basis which is why they are contained within their own separate Python package in the RTTK Project.` | Completed |
+| [[ Multi-threading ]] | *The multi-threading feature of RTTK disperses tool processes to multiple active threads making tools much faster and much more efficient with both time and processing power.* | Completed |
+| [[ Notes ]] | *The notes functionality will allow users to save any loot that they find directly to an organized directory where RTTK will format results in an organized and easily readable format. This will make collecting loot more efficient and it will all be stored in one directory where it can easily be referenced for reports or for later use.* | Started |
 | [[ Custom Tool Plugins ]] | *RTTK will not have every tool that red team members need for every situation. The tool plugins feature will allow users to create their own Python tools using a specific structural format that will allow them to add the tool to their RTTK environment.* | Not Started |
-| [[ Multi-threading ]] | *Disperses processes to multiple active threads.* | Completed |
 
 ## Utility Documentation Index
 | **Utility** | *Utility Description* | *Utility Status* |
