@@ -5,7 +5,7 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | -------- | ------------------ | ------------- |
 | [[ Net Scan ]] | *Network and host scanner with support for multiple different protocols currently including `ARP` and `TCP`. UDP will be added along with other features including a service scan which is currently in development.* | Near Completion |
 | [[ Brutus ]] | *Brute force for `SSH`, `FTP`, `SMTP`, etc. Similar to John the Ripper, this tool will be able to crack hashes and be run against authentication services.* | In Progress |
-| [[ Squeegee ]] | *Web/text crawling, web/text scraping.* | In Progress |
+| [[ Squeegee ]] | *Web/text crawling, web/text scraping. similar to the `cewl` utility except it will be more accurate with keyword identification and word list generation* | In Progress |
 | [[ Dnum ]] | *DNS enumeration: IPs, domain names, and DNS exfiltration.* | Near Completion |
 | [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation.* | Started |
 | [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies.* | Started |
