@@ -4,6 +4,7 @@
 ## Research and Design
 - [[ Resources ]]
 - [[ Troubleshooting ]]
+- [[ Argument Parsing ]]
 
 ## Testing Environment
 - [[ Testing Environment Setup ]]
