@@ -7,10 +7,10 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | [[ Brutus ]] | *Brute force for `SSH`, `FTP`, `SMTP`, etc. Similar to John the Ripper, this tool can be run against authentication services to determine information about the services/backend and find potential active credentials.* | In Progress |
 | [[ Squeegee ]] | *Web/text crawling, web/text scraping. similar to the `cewl` utility except it will be more accurate with keyword identification and word list generation.* | In Progress |
 | [[ Dnum ]] | *DNS enumeration: IPs, domain names, and DNS exfiltration. Allows users to identify hostnames and domains in a target network.* | Near Completion |
-| [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation.* | Started |
-| [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies.* | Started |
-| [[ Vscan ]] | *Vulnerability scanner, SSH, web, SCP, etc.* | Not Started |
-| [[ Sinject ]] | *SQL/command injection.* | Not Started |
+| [[ Crack ]] | *Password cracking, unhashing, unshadowing, wordlist generation. Users will be able to do anything in terms of hashing, hash cracking, and password manipulation.* | Started |
+| [[ Proxy Pong ]] | *Proxy rotation, bounces Connection between proxies. Allows users to stay anonymous during cyber excursions.* | Started |
+| [[ Vscan ]] | *Vulnerability scanner that can scan code, `SSH`, web, `SCP`, and other services.* | Not Started |
+| [[ Sinject ]] | *SQL/command injection and general command injection functionality.* | Not Started |
 | [[ Commander ]] |  | Not Started |
 
 ## Feature Documentation Index
