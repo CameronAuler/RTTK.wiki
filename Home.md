@@ -26,7 +26,7 @@ The RTTK project, also known as the red team toolkit is the swiss army knife of 
 | ----------- | --------------------- | ---------------- |
 | [[ RTTK Tools Package ]] | *While the RTTK tools are neatly organized within the RTTK application structure, the tools themselves can be used on a stand-alone basis which is why they are contained within their own separate Python package in the RTTK Project.` | Completed |
 | [[ Application Structure ]] | *Documentation on Menu navigation, command hierarchy, and tool operations. Everything the user needs to know about how the RTTK project works.* | Completed |
-| [[ Compatability and Installation ]] | *Documentation on RTTK installation and system/environment dependencies. Everything the user needs to make the RTTK project code function properly.* |
+| [[ Compatability and Installation ]] | *Documentation on RTTK installation and system/environment dependencies. Everything the user needs to make the RTTK project code function properly.* | started |
 
 ## Other Documentation
 | Name | Description |
