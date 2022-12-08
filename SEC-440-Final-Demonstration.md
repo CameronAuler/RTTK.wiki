@@ -1,7 +1,6 @@
 ## What We Need To Do
 - Documentation
 - Demo Video
-- Some basic adjustments to the code
 
 ## What We Need To Demo
 - Testing environment.
