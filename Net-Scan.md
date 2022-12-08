@@ -10,7 +10,7 @@ The Net Scan TCP scan takes a host address such as `10.0.0.215` and a range of p
 Example Command: `python3 rttk.py ns TCP 10.0.0.215 0-10000`
 
 ## Service Scan
-The ***Service Scan*** gives the service that each port in a given scan is using.
+The ***Service Scan*** gives the service that each port in a given scan is using. It is run in addition to the TCP scan in which case it uses the `getservbyport()` function. This function searches specific identifiers within the response to the TCP handshake initiated by the scan against a database of previously recorded identifiers. This function works similar to the Nmap service scan.
 
 ## Arp Scan
 The ***ARP Scan*** utilizes the ARP protocol to attempt to . . .
