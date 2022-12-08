@@ -1,12 +1,6 @@
 ## What We Need To Do
 - Documentation
-- Demo Video
 
-## What We Need To Demo
-- Testing environment.
-- ENSM working on the testing environment.
-- The different tools we completed.
-- The modularized organizational structure of the code includes the tools package.
 - Documentation of what we have learned.
    - Scapy
    - Python network programming.
