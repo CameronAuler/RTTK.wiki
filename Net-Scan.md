@@ -23,6 +23,9 @@ Example Network Command: `python3 rttk.py ns arp 10.0.0.0/24`
 
 Example Host Command: `python3 rttk.py ns arp 10.0.0.215`
 
+## Future Plans
+There are more scans and utilities such as a UDP scan and the flags mentioned earlier that we plan on implementing in the future. As of right now, we are focussing on expanding the number of tools that we have and also keeping documentation up to date. This takes precedence over updating our current tools because we want to make te RTTK project more of an actual toolkit rather than just a small collection of a few tools.
+
 ## Resources
 - [Python Network Scanner](https://www.tutorialspoint.com/python_penetration_testing/python_penetration_testing_network_scanner.htm)
 - [Finding a service name, given the port and protocol](https://subscription.packtpub.com/book/networking-and-servers/9781786463999/1/ch01lvl1sec06/finding-a-service-name-given-the-port-and-protocol)
