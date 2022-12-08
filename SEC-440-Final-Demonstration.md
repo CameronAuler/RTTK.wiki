@@ -10,7 +10,6 @@
 - Documentation of what we have learned.
    - Scapy
    - Python network programming.
-   - NMAP module and how it wasn't working.
 - Future plans for RTTK.
    - Exported as a .deb file for easier access and cleaner install.
    - Plans to continue updating this project.
