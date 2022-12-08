@@ -18,10 +18,8 @@ The ***Service Scan*** gives the service that each port in a given scan is using
 The ***ARP Scan*** utilizes the ARP protocol to attempt to request arp information about a specific target or an entire network. Our current code utilizes the Python [Scapy module](https://github.com/CameronAuler/RTTK/wiki/Scapy) which is incredibly fast and efficient. The ARP scan returns active hosts on a network and/or it can identify the MAC addresses of specific hosts.
 
 Example Network Command: `python3 rttk.py ns arp 10.0.0.0/24`
-Example Host Command: `python3 rttk.py ns arp 10.0.0.215`
 
-## Other Scans
-- [Python Network Scanner](https://www.tutorialspoint.com/python_penetration_testing/python_penetration_testing_network_scanner.htm)
+Example Host Command: `python3 rttk.py ns arp 10.0.0.215`
 
 ## Scapy ARP scan resources
 - [Examples](https://www.programcreek.com/python/example/103593/scapy.all.srp)
@@ -30,6 +28,9 @@ Example Host Command: `python3 rttk.py ns arp 10.0.0.215`
 ## Service Scan Resources
 - [Finding a service name, given the port and protocol](https://subscription.packtpub.com/book/networking-and-servers/9781786463999/1/ch01lvl1sec06/finding-a-service-name-given-the-port-and-protocol)
 - [Getservbyport() - Get Service Name From Port Number Using Python](https://pythontic.com/modules/socket/getservbyport)
+
+## Resources
+- [Python Network Scanner](https://www.tutorialspoint.com/python_penetration_testing/python_penetration_testing_network_scanner.htm)
 
 ## Multi-Processing
 - [Unlocking your CPU cores in Python (multiprocessing)](https://www.youtube.com/watch?v=X7vBbelRXn0&t=1s)
