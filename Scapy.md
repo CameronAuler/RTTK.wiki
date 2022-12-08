@@ -2,5 +2,7 @@ Scapy is a Python module imported as `scapy.all` that has many different functio
 
 ![](https://github.com/CameronAuler/RTTK/blob/eced68a602b3b2e80299e78f22bf54e10d1521e1/ARP%20scanner.png)
 
+What the script above does is it accesses the ARP table for the Network and retrieves the entries associated with a specific network or host address and their corresponding MAC addresses. 
+
 ## Resources
 [Scapy: All-in-One Networking Tool](https://resources.infosecinstitute.com/topic/scapy-all-in-one-networking-tool/)
