@@ -1,3 +1,3 @@
-Scapy is a Python module imported as `scapy.all` that has many different functionalities. In addition to the `ARP` scan functionality in the Net Scan tool, Scapy also provides so many other things such as sending invalid frames, injecting [802.11 action frames](https://community.arubanetworks.com/blogs/gstefanick1/2020/10/20/80211-action-frames), VLAN hopping, ARP cache poisoning and more.
+Scapy is a Python module imported as `scapy.all` that has many different functionalities. In addition to the `ARP` scan functionality in the Net Scan tool, Scapy also provides so many other things such as sending invalid frames, injecting [802.11 action frames](https://community.arubanetworks.com/blogs/gstefanick1/2020/10/20/80211-action-frames), VLAN hopping, ARP cache poisoning and more. This amazing tool is also very easy to understand and allows for easy manipulation and collection of packets over networks.
 
 ## Resources
