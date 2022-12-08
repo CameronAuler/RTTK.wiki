@@ -4,6 +4,7 @@
 ## Research and Design
 - [[ Resources ]]
 - [[ Troubleshooting ]]
+- [[ Python Network Programming ]]
 - [[ Argument Parsing ]]
 - [[ Scapy ]]
 
