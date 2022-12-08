@@ -5,6 +5,7 @@
 - [[ Resources ]]
 - [[ Troubleshooting ]]
 - [[ Python Network Programming ]]
+- [[ Python System Programming ]]
 - [[ Argument Parsing ]]
 - [[ Scapy ]]
 
