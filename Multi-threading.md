@@ -9,6 +9,7 @@ Thread pooling is a technique used by Python and other languages to allow parame
 
 
 ## Multi-processing
+RTTK does not have multi-processing implemented, but it will be researched and used in the future to further increase the efficiency of the tools and make the user experience more optimal for hacking under pressure.
 
 ## Resources
 - [Why should we use multithreading](https://www.youtube.com/watch?v=R4Oz8JUuM4s)
