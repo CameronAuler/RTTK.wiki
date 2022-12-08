@@ -1,4 +1,6 @@
 Scapy is a Python module imported as `scapy.all` that has many different functionalities. In addition to the `ARP` scan functionality in the Net Scan tool, Scapy also provides so many other things such as sending invalid frames, injecting [802.11 action frames](https://community.arubanetworks.com/blogs/gstefanick1/2020/10/20/80211-action-frames), VLAN hopping, ARP cache poisoning and more. This amazing tool is also very easy to understand and allows for easy manipulation and collection of packets over networks. In addition to this, it also already has pre-programmed output parsing to allow programmers to easily understand the output. However, Scapy also offers raw data output which was used for the `ARP` scan functionality of Net Scan so that a custom output could be created for that tool.
 
+![](https://github.com/CameronAuler/RTTK/blob/eced68a602b3b2e80299e78f22bf54e10d1521e1/ARP%20scanner.png)
+
 ## Resources
 [Scapy: All-in-One Networking Tool](https://resources.infosecinstitute.com/topic/scapy-all-in-one-networking-tool/)
