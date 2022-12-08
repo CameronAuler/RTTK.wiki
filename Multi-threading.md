@@ -15,4 +15,4 @@ RTTK does not have multi-processing implemented, but it will be researched and u
 - [Why should we use multithreading](https://www.youtube.com/watch?v=R4Oz8JUuM4s)
 - [Multithreading in Python](https://www.geeksforgeeks.org/multithreading-python-set-1/)
 - [Unlocking your CPU cores in Python (multiprocessing)](https://www.youtube.com/watch?v=X7vBbelRXn0&t=1s)
-- - [Thread Pools](https://www.youtube.com/watch?v=IEEhzQoKtQU)
+- [Thread Pools](https://www.youtube.com/watch?v=IEEhzQoKtQU)
